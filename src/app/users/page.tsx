@@ -57,7 +57,7 @@ export default function UsersPage() {
             <Paper sx={{ p: 3 }}>
                 <Typography
                     variant="h4"
-                    mb={2}
+                    style={{marginBottom: "5px"}}
                 >
                     Users
                 </Typography>

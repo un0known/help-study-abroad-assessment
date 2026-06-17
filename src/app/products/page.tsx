@@ -74,8 +74,9 @@ export default function ProductsPage() {
             }}>
                 <Typography
                     variant="h4"
-                    mb={2}
-                    style={{ color: "black" }}
+                    sx={{
+                        color: "black", marginBottom: "2px"
+                    }}
                 >
                     Products
                 </Typography>
@@ -129,12 +130,12 @@ export default function ProductsPage() {
                     {memoizedProducts.map(
                         (product) => (
                             <Grid
-                                item xs={12} sm={6} md={4}
+                                size={{xs: 8,sm: 3.8, md: 2.4,}}
                                 key={product.id}
                             >
                                 <ProductCard product={product} />
                             </Grid>
-                        )   
+                        )
                     )}
                 </Grid>
 

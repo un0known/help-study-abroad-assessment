@@ -7,7 +7,8 @@ interface UserStore {
 
     fetchUsers: (
         limit?: number,
-        skip?: number
+        skip?: number,
+        search?: string
     ) => Promise<void>;
 }
 

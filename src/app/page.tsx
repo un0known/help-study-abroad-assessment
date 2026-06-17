@@ -17,7 +17,9 @@ export default function Home() {
           gap: 3,
         }}
       >
-        <Typography variant="h2" fontWeight="bold">
+        <Typography variant="h2" sx={{
+          fontWeight: "bold",
+        }}>
           Admin Dashboard
         </Typography>
 
