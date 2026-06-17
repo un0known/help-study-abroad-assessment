@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Admin Dashboard
 
-## Getting Started
+A modern Admin Dashboard built with Next.js, TypeScript, Material UI, Zustand, and NextAuth. This application provides authentication, user management, and product management features using the DummyJSON API.
 
-First, run the development server:
+## Features
+
+### Authentication
+
+* Login with NextAuth Credentials Provider
+* Protected Routes
+* Session Management
+* Authentication State Management with Zustand
+
+### Users Module
+
+* View Users List
+* Search Users
+* Pagination
+* User Detail Page
+
+### Products Module
+
+* View Products List
+* Search Products
+* Category Filtering
+* Pagination
+* Product Detail Page
+
+### State Management
+
+* Zustand for Global State Management
+* Auth Store
+* User Store
+* Product Store
+
+### Performance Optimizations
+
+* Client-side caching using Zustand
+* useMemo
+* useCallback
+* React.memo
+
+## Tech Stack
+
+* Next.js 15
+* TypeScript
+* Material UI (MUI)
+* NextAuth
+* Zustand
+* DummyJSON API
+
+## Project Structure
+
+```bash
+src/
+├── app/
+│   ├── login/
+│   ├── dashboard/
+│   ├── users/
+│   └── products/
+│
+├── components/
+│   ├── ProtectedRoute.tsx
+│   └── ProductCard.tsx
+│
+├── store/
+│   ├── authStore.ts
+│   ├── userStore.ts
+│   └── productStore.ts
+│
+└── app/api/auth/[...nextauth]/
+```
+
+## Installation
+
+1. Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+2. Install dependencies
+
+```bash
+npm install
+```
+
+3. Create environment file
+
+```env
+NEXTAUTH_SECRET=your_secret_key
+NEXTAUTH_URL=http://localhost:3000
+```
+
+4. Run development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Demo Credentials
 
-## Learn More
+```txt
+Username: emilys
+Password: emilyspass
+```
 
-To learn more about Next.js, take a look at the following resources:
+## API Source
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+DummyJSON API
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Authentication: https://dummyjson.com/auth/login
+* Users: https://dummyjson.com/users
+* Products: https://dummyjson.com/products
 
-## Deploy on Vercel
+## Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Developed as part of a Frontend Developer Assessment using Next.js, TypeScript, Material UI, Zustand, and NextAuth.
